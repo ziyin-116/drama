@@ -1,0 +1,284 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Microsoft JhengHei", sans-serif;
+  background-color: #faf6f0;
+  color: #2c2523;
+  padding-top: 112px;
+}
+
+/* 頂部導覽列 */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #fffdf9;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+.top-bar {
+  background-color: #7a2021;
+  height: 28px;
+  line-height: 28px;
+  font-size: 13px;
+  color: #f3e2c7;
+  padding: 0 30px;
+  text-align: right;
+}
+.brand-bar {
+  padding: 10px 30px;
+  background-color: #fffdf9;
+}
+.brand-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #7a2021;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+.brand-title:hover {
+  color: #7a2021;
+  text-decoration: none;
+}
+
+.seal-icon {
+  width: 16px;
+  height: 16px;
+  background-color: #7a2021;
+  border: 2px solid #c59b5f;
+  transform: rotate(45deg);
+  display: inline-block;
+  margin-right: 12px;
+}
+
+/* 主選單 */
+.main-nav {
+  background-color: #2b1d1c;
+  border-bottom: 2px solid #c59b5f;
+}
+.nav-menu {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  max-width: 1140px;
+}
+.nav-item {
+  position: relative;
+  flex: 1;
+  text-align: center;
+  border-right: 1px solid rgba(197, 155, 95, 0.3);
+}
+.nav-link {
+  display: block;
+  padding: 12px 15px;
+  color: #f7efe5;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.nav-item:hover .nav-link {
+  background-color: #7a2021;
+  color: #f5deb3;
+}
+
+/* 跳出子選單 */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #fffdf9;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  list-style: none;
+  padding: 5px 0;
+  margin: 0;
+  text-align: left;
+  border-top: 3px solid #7a2021;
+}
+.nav-item:hover .submenu {
+  display: block;
+}
+.submenu li a {
+  display: block;
+  padding: 8px 16px;
+  color: #3a2e2c;
+  font-size: 14px;
+  text-decoration: none;
+  border-bottom: 1px solid #f2ebe1;
+  transition: 0.2s;
+}
+.submenu li a:hover {
+  background-color: #f7efe5;
+  color: #7a2021;
+  font-weight: bold;
+  padding-left: 22px;
+}
+
+/* 輪播區 */
+.carousel-area {
+  background: linear-gradient(135deg, #3b1718, #1c1212);
+  padding: 35px 0;
+  border-bottom: 3px solid #c59b5f;
+}
+.carousel-poster {
+  height: 430px;
+  object-fit: contain;
+  background-color: #120b0b;
+  border-radius: 12px;
+  border: 2px solid #c59b5f;
+}
+.caption-badge {
+  background-color: rgba(43, 29, 28, 0.85);
+  border: 1px solid #c59b5f;
+  color: #f5deb3;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* 共用標題與切換按鈕 */
+.content-section {
+  padding-top: 55px;
+  padding-bottom: 20px;
+}
+.section-title {
+  text-align: center;
+  font-weight: bold;
+  color: #7a2021;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #c59b5f;
+}
+.btn-group-bar {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.tab-btn {
+  border: 1.5px solid #7a2021;
+  background-color: #fffdf9;
+  color: #7a2021;
+  padding: 6px 18px;
+  margin: 4px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.tab-btn:hover {
+  background-color: #7a2021;
+  color: #fff;
+}
+
+.info-card {
+  background-color: #fffdf9;
+  border-radius: 15px;
+  padding: 28px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eadfce;
+}
+.poster-img {
+  width: 100%;
+  height: 400px;
+  object-fit: contain;
+  background-color: #1f1716;
+  border-radius: 10px;
+  border: 2px solid #dfd0ba;
+  transition: 0.3s;
+}
+.poster-img:hover {
+  transform: scale(1.03);
+}
+.tag-label {
+  display: inline-block;
+  background-color: #f3e4cc;
+  color: #7a2021;
+  border: 1px solid #c59b5f;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.card-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #7a2021;
+  margin-bottom: 15px;
+}
+.cast-box {
+  background-color: #f7f1e8;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border-left: 4px solid #c59b5f;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+.synopsis-text {
+  font-size: 16px;
+  font-weight: bold;
+  color: #241d1c;
+  line-height: 1.8;
+}
+
+/* 創設原由 */
+.origin-card {
+  background-color: #fffdf9;
+  border-radius: 15px;
+  padding: 35px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+  border-left: 8px solid #7a2021;
+}
+.circle-deco1 {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  border-radius: 100%;
+  background-color: rgba(197, 155, 95, 0.2);
+  top: -40px;
+  right: -30px;
+}
+.circle-deco2 {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  border-radius: 100%;
+  background-color: rgba(122, 32, 33, 0.1);
+  bottom: -25px;
+  right: 80px;
+}
+.watermark {
+  position: absolute;
+  bottom: 10px;
+  right: 25px;
+  font-size: 56px;
+  font-weight: bold;
+  color: rgba(122, 32, 33, 0.07);
+}
+.origin-heading {
+  font-weight: bold;
+  color: #7a2021;
+  margin-bottom: 14px;
+}
+.origin-text {
+  font-size: 16px;
+  line-height: 1.9;
+  position: relative;
+}
+
+/* 頁尾 */
+footer {
+  background-color: #2b1d1c;
+  color: #e6d7c3;
+  border-top: 3px solid #c59b5f;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+  font-size: 14px;
+}

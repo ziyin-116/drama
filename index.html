@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>陸劇迷的天地</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 頂部導覽列 -->
+  <header class="site-header">
+    <div class="top-bar">
+陸劇片單整理
+    </div>
+    <div class="brand-bar">
+      <a href="#" class="brand-title">
+        <span class="seal-icon"></span>陸劇迷的天地
+      </a>
+    </div>
+    <nav class="main-nav">
+      <ul class="nav-menu">
+        <!-- 推薦片單 -->
+        <li class="nav-item">
+          <a href="#sec-rec" class="nav-link">推薦片單 ▾</a>
+          <ul class="submenu">
+            <li><a href="#sec-rec" onclick="showRec('rec1')">1. 入青雲</a></li>
+            <li><a href="#sec-rec" onclick="showRec('rec2')">2. 逐玉</a></li>
+            <li><a href="#sec-rec" onclick="showRec('rec3')">3. 錦月如歌</a></li>
+          </ul>
+        </li>
+        <!-- 演員介紹 -->
+        <li class="nav-item">
+          <a href="#sec-actor" class="nav-link">演員介紹 ▾</a>
+          <ul class="submenu">
+            <li><a href="#sec-actor" onclick="showActor('act1')">1. 侯明昊</a></li>
+            <li><a href="#sec-actor" onclick="showActor('act2')">2. 田曦薇</a></li>
+            <li><a href="#sec-actor" onclick="showActor('act3')">3. 王楚然</a></li>
+          </ul>
+        </li>
+        <!-- 2026爆劇 -->
+        <li class="nav-item">
+          <a href="#sec-2026" class="nav-link">2026爆劇 ▾</a>
+          <ul class="submenu">
+            <li><a href="#sec-2026" onclick="showHot('hot1')">1. 雀骨</a></li>
+            <li><a href="#sec-2026" onclick="showHot('hot2')">2. 蘭香如故</a></li>
+            <li><a href="#sec-2026" onclick="showHot('hot3')">3. 今天是太陽雨</a></li>
+            <li><a href="#sec-2026" onclick="showHot('hot4')">4. 早春晴朗</a></li>
+            <li><a href="#sec-2026" onclick="showHot('hot5')">5. 成何體統</a></li>
+          </ul>
+        </li>
+        <!-- 創設原由 -->
+        <li class="nav-item">
+          <a href="#sec-origin" class="nav-link">創設原由</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 輪播區 -->
+  <section class="carousel-area">
+    <div id="dramaCarousel" class="carousel slide container" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#dramaCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#dramaCarousel" data-slide-to="1"></li>
+        <li data-target="#dramaCarousel" data-slide-to="2"></li>
+      </ol>
+      <div class="carousel-inner">
+        <!-- 入青雲 -->
+        <div class="carousel-item active">
+          <img src="https://image.tmdb.org/t/p/original/jin36YisXjZEdd2m0aEroQJfvNp.jpg" class="d-block w-100 carousel-poster" alt="入青雲">
+          <div class="carousel-caption">
+            <span class="caption-badge">推薦片單｜《入青雲》</span>
+          </div>
+        </div>
+        <!-- 逐玉 -->
+        <div class="carousel-item">
+          <img src="https://image.tmdb.org/t/p/original/r0tun2ibKc9YucnQ57rUUMC8s8j.jpg" class="d-block w-100 carousel-poster" alt="逐玉">
+          <div class="carousel-caption">
+            <span class="caption-badge">推薦片單｜《逐玉》</span>
+          </div>
+        </div>
+        <!-- 錦月如歌 -->
+        <div class="carousel-item">
+          <img src="https://image.tmdb.org/t/p/original/zHy4pWFdJLzR4AkKcelpr20R3tN.jpg" class="d-block w-100 carousel-poster" alt="錦月如歌">
+          <div class="carousel-caption">
+            <span class="caption-badge">推薦片單｜《錦月如歌》</span>
+          </div>
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#dramaCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </a>
+      <a class="carousel-control-next" href="#dramaCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </a>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- 推薦片單 -->
+    <section id="sec-rec" class="content-section">
+      <h2 class="section-title">一、推薦片單</h2>
+      <div class="btn-group-bar">
+        <button class="tab-btn" onclick="showRec('rec1')">1. 入青雲</button>
+        <button class="tab-btn" onclick="showRec('rec2')">2. 逐玉</button>
+        <button class="tab-btn" onclick="showRec('rec3')">3. 錦月如歌</button>
+      </div>
+
+      <!-- 入青雲 -->
+      <div id="rec1" class="info-card">
+        <div class="row align-items-center">
+          <div class="col-md-4">
+            <img src="https://image.tmdb.org/t/p/original/tVxQ8DsHM90bAS86cu7oUMF9hie.jpg" class="poster-img" alt="入青雲">
+          </div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">私房推薦</span> -->
+            <h3 class="card-heading">入青雲</h3>
+            <p class="cast-box">主演：侯明昊（飾 紀伯宰）、盧昱曉（飾 明意）</p>
+            <p class="synopsis-text">劇情介紹：在合虛六境一年一度的「青雲大會」上，出身極星淵的罪囚鬥者紀伯宰一舉擊敗了已連勝七年的冷酷女戰神明意，一夜之間成為最受矚目的新星。身中劇毒的明意為尋求「黃粱夢」解藥，化身柔弱舞姬接近紀伯宰；兩人各自懷抱秘密、表面溫情試探實則步步為營，在聯手對抗幕後黑手的過程中互生情愫，並攜手守護六境公平與正義。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 逐玉 -->
+      <div id="rec2" class="info-card" style="display: none;">
+        <div class="row align-items-center">
+          <div class="col-md-4">
+            <img src="https://image.tmdb.org/t/p/original/cYV1cn51qeu7aLqMUrSsmPe1QNo.jpg" class="poster-img" alt="逐玉">
+          </div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">私房推薦</span> -->
+            <h3 class="card-heading">逐玉</h3>
+            <p class="cast-box">主演：張凌赫（飾 謝征）、田曦薇（飾 樊長玉）</p>
+            <p class="synopsis-text">劇情介紹：父母雙亡的屠戶女樊長玉為了守住家業與幼妹，與落難隱姓埋名的落魄侯爺謝征達成「假入贅」契約，一個圖保住家產、一個圖借身分隱匿復仇。兩人在市井煙火中漸生真情，卻因戰火被迫分離；樊長玉毅然提著殺豬刀奔赴沙場尋找親人與愛人，謝征也重披戰甲恢復鐵血侯爺身分，最終兩人在戰場並肩作戰、揭開當年血案真相。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 錦月如歌 -->
+      <div id="rec3" class="info-card" style="display: none;">
+        <div class="row align-items-center">
+          <div class="col-md-4">
+            <img src="https://image.tmdb.org/t/p/original/yVscbURLf89Kr899rofGEYJN4Rv.jpg" class="poster-img" alt="錦月如歌">
+          </div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">私房推薦</span> -->
+            <h3 class="card-heading">錦月如歌</h3>
+            <p class="cast-box">主演：周也（飾 禾晏）、丞磊（飾 肖珏）</p>
+            <p class="synopsis-text">劇情介紹：將門嫡女禾晏為保家族爵位，自幼戴上面具替兄長征戰沙場立下赫赫戰功，卻在兄長回歸後遭家族背叛陷害而雙目失明、險些喪命。大難不死的禾晏改換身分，女扮男裝投身掖州衛重新從小兵做起，並與昔日同窗、冷面都督肖珏再度相遇。兩人從彼此猜忌到聯手破局，經歷生死考驗後攜手洗雪冤屈、保家衛國。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 演員介紹 -->
+    <section id="sec-actor" class="content-section">
+      <h2 class="section-title">二、演員介紹</h2>
+      <div class="btn-group-bar">
+        <button class="tab-btn" onclick="showActor('act1')">1. 侯明昊</button>
+        <button class="tab-btn" onclick="showActor('act2')">2. 田曦薇</button>
+        <button class="tab-btn" onclick="showActor('act3')">3. 王楚然</button>
+      </div>
+
+      <!-- 侯明昊 -->
+      <div id="act1" class="info-card">
+        <div class="row align-items-center">
+          <div class="col-md-4">
+            <img src="https://img.ttshow.tw/images/coco/6d2b400bly1icurr93of8j22402tc7wj.jpg" class="poster-img" alt="侯明昊">
+          </div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">焦點人氣演員</span> -->
+            <h3 class="card-heading">侯明昊</h3>
+            <p class="cast-box">代表作品：《入青雲》（飾 紀伯宰）、《雀骨》（飾 蕭無衣）、《大夢歸離》（飾 趙遠舟）</p>
+            <p class="synopsis-text">演員介紹：擁有兼具少年感與清冷貴氣的出眾外型，近年在多部古裝奇幻與權謀劇中展現亮眼表現。無論是《入青雲》中表面玩世不恭、實則深藏算計的紀伯宰，還是《雀骨》裡運籌帷幄、氣場強大的世子蕭無衣，都能透過細膩的眼神戲與打戲張力精準詮釋角色的複雜層次。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 田曦薇 -->
+      <div id="act2" class="info-card" style="display: none;">
+        <div class="row align-items-center">
+          <div class="col-md-4">
+            <img src="https://image.tmdb.org/t/p/w500/8k0wgguw0sYfZjG6hw7ntQnYrOn.jpg" class="poster-img" alt="田曦薇">
+          </div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">焦點人氣演員</span> -->
+            <h3 class="card-heading">田曦薇</h3>
+            <p class="cast-box">代表作品：《逐玉》（飾 樊長玉）、《嫁金釵》（飾 阿醜／魏嬈）、《卿卿日常》（飾 李薇）</p>
+            <p class="synopsis-text">演員介紹：以甜美靈動的笑容與極具感染力的原聲台詞深受觀眾喜愛，戲路在甜寵與堅韌大女主之間切換自如。從《逐玉》裡爽朗果敢、敢提刀上戰場的屠戶女樊長玉，到《嫁金釵》中一人分飾雙重身分、在豪門中逆襲破局的堅韌女主，展現出極強的角色可塑性與爆發力。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 王楚然 -->
+      <div id="act3" class="info-card" style="display: none;">
+        <div class="row align-items-center">
+          <div class="col-md-4">
+            <img src="https://image.tmdb.org/t/p/original/rFQrl7NvmiPi12WoyykPsI4JSPQ.jpg" class="poster-img" alt="王楚然">
+          </div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">焦點人氣演員</span> -->
+            <h3 class="card-heading">王楚然</h3>
+            <p class="cast-box">代表作品：《成何體統》（飾 庾晚音）、《柳舟記》（飾 柳眠棠）、《清平樂》（飾 張貴妃）、《聽說你喜歡我》（飾 阮流箏）</p>
+            <p class="synopsis-text">演員介紹：擁有極具古典韻味與明豔大氣的高顏值，古裝造型尤其令人驚豔。無論是《柳舟記》裡外柔內剛、聰慧果敢的柳眠棠，還是 2026 話題爆劇《成何體統》中穿書成反派妖妃、表面美豔實則內心戲超多的現代社畜庾晚音，都能憑藉自然靈動的演技與強大氣場輕鬆駕馭。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2026熱播劇 -->
+    <section id="sec-2026" class="content-section">
+      <h2 class="section-title">三、2026 爆劇片單</h2>
+      <div class="btn-group-bar">
+        <button class="tab-btn" onclick="showHot('hot1')">1. 雀骨</button>
+        <button class="tab-btn" onclick="showHot('hot2')">2. 蘭香如故</button>
+        <button class="tab-btn" onclick="showHot('hot3')">3. 今天是太陽雨</button>
+        <button class="tab-btn" onclick="showHot('hot4')">4. 早春晴朗</button>
+        <button class="tab-btn" onclick="showHot('hot5')">5. 成何體統</button>
+      </div>
+
+      <!-- 1.雀骨 -->
+      <div id="hot1" class="info-card">
+        <div class="row align-items-center">
+          <div class="col-md-4"><img src="https://image.tmdb.org/t/p/original/gp2HLA0lMmNMAQUdTK8UbIJb4uH.jpg" class="poster-img" alt="雀骨"></div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">2026高討論度爆劇</span> -->
+            <h3 class="card-heading">1. 雀骨</h3>
+            <p class="cast-box">主演：侯明昊（飾 蕭無衣）、艾米（飾 謝嘉魚）</p>
+            <p class="synopsis-text">劇情介紹：太傅之女謝嘉魚因家族捲入朝堂風波，被迫替嫁入靖安王府，與表面病弱實則深謀遠慮的世子蕭無衣結為夫妻。身處各方勢力博弈的漩渦中心，兩人從最初的互相防備與試探，到攜手在波譎雲詭的朝局中步步為營、共渡生死難關，在權謀交鋒裡滋長出堅不可摧的深情。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2.蘭香如故 -->
+      <div id="hot2" class="info-card" style="display: none;">
+        <div class="row align-items-center">
+          <div class="col-md-4"><img src="https://image.tmdb.org/t/p/original/dfDdxchCRXHtcbjdoxQADgUE2qJ.jpg" class="poster-img" alt="蘭香如故"></div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">2026高討論度爆劇</span> -->
+            <h3 class="card-heading">2. 蘭香如故</h3>
+            <p class="cast-box">主演：譚松韻（飾 許蘭香）、劉學義（飾 林錦樓）</p>
+            <p class="synopsis-text">劇情介紹：昔日名門沈家遭逢滅門冤案，大小姐沈嘉蘭在絕境中頂替已故丫鬟許蘭香的身分潛入林府為奴。憑藉過人的聰慧、堅韌與醫藥才華，她在等級森嚴的深宅內院中步步晉升，不僅贏得林府長孫林錦樓的賞識與深情守護，更在他的協助下抽絲剝繭，最終替沈家洗清沉冤。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.今天是太陽雨 -->
+      <div id="hot3" class="info-card" style="display: none;">
+        <div class="row align-items-center">
+          <div class="col-md-4"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWKyJKKEGdVN4pdooCoMhXAOQecwWL_ii1abjx7lIZ_8sfxO25N5F8jqI&s=10" class="poster-img" alt="今天是太陽雨"></div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">2026高討論度爆劇</span> -->
+            <h3 class="card-heading">3. 今天是太陽雨</h3>
+            <p class="cast-box">主演：楊紫（飾 鄭雨）、董子健（飾 陳陽）</p>
+            <p class="synopsis-text">劇情介紹：講述在都市快節奏生活中各自背負家庭與事業壓力的兩位年輕人，在一個又哭又笑的「太陽雨」午後意外相遇。兩人在日常瑣碎與人生低谷中成為彼此最溫暖的避風港，用細水長流的陪伴治癒過往創傷，寫下一段既有現實煙火氣又充滿溫柔力量的現代治癒物語。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4.早春晴朗 -->
+      <div id="hot4" class="info-card" style="display: none;">
+        <div class="row align-items-center">
+          <div class="col-md-4"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBu_JyidPWlDBv2a8snwaGJyjob2PEwz2xPsWmImnptoPTWpSbcEKYyTbL&s=10" class="poster-img" alt="早春晴朗"></div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">2026高討論度爆劇</span> -->
+            <h3 class="card-heading">4. 早春晴朗</h3>
+            <p class="cast-box">主演：井柏然（飾 欒念）、孫千（飾 尚之桃）</p>
+            <p class="synopsis-text">劇情介紹：平凡女孩尚之桃誤打誤撞進入頂尖廣告公司，成為毒舌嚴苛的上司欒念手下的職場菜鳥。她在高壓工作環境中從手足無措一步步成長為獨當一面的資深企劃，兩人也在並肩作戰的日夜裡暗生情愫；經歷過職場浮沉、理念分歧與六年分離後，最終在早春重逢迎來破鏡重圓。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5.成何體統 -->
+      <div id="hot5" class="info-card" style="display: none;">
+        <div class="row align-items-center">
+          <div class="col-md-4"><img src="https://image.tmdb.org/t/p/original/ztYVyyeTYpqPDATovDMReLCiEKy.jpg" class="poster-img" alt="成何體統"></div>
+          <div class="col-md-8">
+            <!-- <span class="tag-label">2026高討論度爆劇</span> -->
+            <h3 class="card-heading">5. 成何體統</h3>
+            <p class="cast-box">主演：王楚然（飾 庾晚音）、丞磊（飾 夏侯澹）</p>
+            <p class="synopsis-text">劇情介紹：現代社畜王翠花意外穿書成為小說裡的反派妖妃庾晚音，原以為要照著劇本走向必死結局，卻在試探暴君夏侯澹時用一句「How are you?」意外發現對方竟也是現代穿越者！兩個現代靈魂在古代宮廷裡秘密結盟，一邊用現代思維改寫劇情保命，一邊聯手對抗原著主角團並收穫真摯愛情。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 創設原由 -->
+    <section id="sec-origin" class="content-section">
+      <h2 class="section-title">四、創設原由</h2>
+      <div class="origin-card">
+        <div class="circle-deco1"></div>
+        <div class="circle-deco2"></div>
+        <div class="watermark">DRAMA</div>
+        <h4 class="origin-heading">為什麼選擇這個主題？</h4>
+        <p class="origin-text">
+          平時在課餘時間最喜歡透過追劇放鬆，無論是古裝權謀劇、仙俠劇，還是貼近日常的現代劇，每一部好作品都能帶來滿足感。<br>
+          為了把幾部看過覺得最值得推坑的好劇、喜愛的實力派演員，以及2026年話題度討論度高的熱播劇記錄下來，特別打造了這個專屬的<strong>「陸劇迷的天地」</strong>，希望讓同樣喜歡追劇的朋友能快速找到下一部好劇！
+          希望大家寒假也能找到很多好看的劇們❤️
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="mb-0">© 陸劇迷的天地 ｜ 個人網頁設計期末專題</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    function showRec(id) {
+      document.getElementById("rec1").style.display = "none";
+      document.getElementById("rec2").style.display = "none";
+      document.getElementById("rec3").style.display = "none";
+      document.getElementById(id).style.display = "block";
+    }
+
+    function showActor(id) {
+      document.getElementById("act1").style.display = "none";
+      document.getElementById("act2").style.display = "none";
+      document.getElementById("act3").style.display = "none";
+      document.getElementById(id).style.display = "block";
+    }
+
+    function showHot(id) {
+      for (var i = 1; i <= 5; i++) {
+        document.getElementById("hot" + i).style.display = "none";
+      }
+      document.getElementById(id).style.display = "block";
+    }
+  </script>
+</body>
+</html>
